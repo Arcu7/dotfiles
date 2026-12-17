@@ -89,9 +89,8 @@ eval "$(uvx --generate-shell-completion bash)"
 
 # opencode
 export PATH=/home/rifaldo/.opencode/bin:$PATH
-. "/home/rifaldo/.deno/env"
 
-# NVM
+# node stuff
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"                   # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion" # This loads nvm bash_completion
